@@ -4,6 +4,16 @@ All notable changes to this package are recorded here. [Keep a Changelog](https:
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-23 - Azure.Messaging.ServiceBus 7.21
+
+### Changed
+
+- **Depends on Azure.Messaging.ServiceBus 7.21.0** (was 7.20.1). A project that pins it below 7.21.0 itself gets a package downgrade error (NU1605) on restore; raise the pin or drop it.
+
+- Built against Tamp 1.21.2 (was 1.21.0) and Microsoft.SourceLink.GitHub 11.0.101. Nothing in this package's behaviour changes with either.
+
+No API change.
+
 ## [0.2.0] - 2026-11-20 - .NET 11 in, .NET 8 and .NET 9 out
 
 ### Changed
